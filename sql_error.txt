@@ -1,0 +1,1 @@
+alter table `challenges` add constraint `challenges_subject_id_foreign` foreign key (`subject_id`) references `subjects` (`id`) on delete set null
